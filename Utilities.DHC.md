@@ -1,6 +1,5 @@
-`com.csatimes.dojma.utilities.DHC`
-
-Access `public`
+package [`com.csatimes.dojma.utilities.DHC`](https://github.com/MobileApplicationsClub/DoJMA/blob/master/app/src/main/java/com/csatimes/dojma/utilities/DHC.java)<br>
+access `public`<br>
 
 ##About
 A helper class that contains various constants used throughout the project. Also contains useful static functions.
