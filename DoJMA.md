@@ -1,7 +1,7 @@
 This is the <a href="https://developer.android.com/reference/android/app/Application.html">Application</a> class where initialisation is done for external libraries
 
 
-First indicate to the <a href="https://github.com/MobileApplicationsClub/DoJMA/blob/master/app/src/main/AndroidManifest.xml#L26">AndroidManifest.xml</a> that this class is the Application class as shown here
+First indicate to the <a href="https://github.com/MobileApplicationsClub/DoJMA/blob/master/app/src/main/AndroidManifest.xml#L26">AndroidManifest.xml</a> that this class is the <a href="https://developer.android.com/reference/android/app/Application.html">Application</a> class as shown here
 
 ```xml
     <manifest
