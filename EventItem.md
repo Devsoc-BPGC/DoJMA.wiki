@@ -1,4 +1,5 @@
-`com.csatimes.dojma.models.EventItem` Extends <a href="https://realm.io/docs/java/latest/api/io/realm/RealmObject.html">`RealmObject`</a>
+package `com.csatimes.dojma.models.EventItem`<br>
+extends <a href="https://realm.io/docs/java/latest/api/io/realm/RealmObject.html">`RealmObject`</a>
 
 Access `public`
 
