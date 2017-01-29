@@ -41,7 +41,7 @@ External Libraries that are initialised here
         //Initialises the Fresco engine
         Fresco.initialize(this);
         //Initialise the relam database
-        //Name - from <a href="https://github.com/MobileApplicationsClub/DoJMA/wiki/DHC#constants">DHC Constants</a>
+        //Name - from <a href="https://github.com/MobileApplicationsClub/DoJMA/wiki/utilities.DHC#constants">DHC Constants</a>
         //Schema version depends on which version of the database we are at
         //If schema version is different from the current version then delete the database
         Realm.init(this);
