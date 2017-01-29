@@ -1,1 +1,1 @@
-c. Mobile Applications Club
+Mobile Applications Club
