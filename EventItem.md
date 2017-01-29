@@ -1,7 +1,6 @@
-package `com.csatimes.dojma.models.EventItem`<br>
-extends <a href="https://realm.io/docs/java/latest/api/io/realm/RealmObject.html">`RealmObject`</a>
-
-Access `public`
+package [`com.csatimes.dojma.models.EventItem](https://github.com/MobileApplicationsClub/DoJMA/blob/master/app/src/main/java/com/csatimes/dojma/models/EventItem.java)<br>
+extends [`RealmObject`](https://realm.io/docs/java/latest/api/io/realm/RealmObject.html)<br>
+access `public`
 
 ```java
 @Primary String key
