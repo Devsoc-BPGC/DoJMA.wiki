@@ -43,7 +43,7 @@ Notes - This method only checks whether the device is connected to a network or 
    isUserOnline = DHC.isOnline(myContext);
 ```
    
-###Constants <a id="constants"/>
+###<a id="constants">Constants</a>
 All constants are `public` `static` and `final`
 ```java
     public static final String USER_PREFERENCES = "USER_PREFS";
